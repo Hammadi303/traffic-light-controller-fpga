@@ -7,3 +7,17 @@ sim/work/
 *.bak
 transcript
 vsim.wlf
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
+
+# ModelSim generated files
+sim/work/
+sim/transcript
+sim/vsim.wlf
+*.wlf
+*.bak
+incremental_db/
+**/sim/work/
